@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="et">
+<head>
+    <meta charset="utf-8">
+    <title>LabBooki ressursid</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #111; padding: 8px; text-align: left; }
+        th { background: #3f7caf; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Nõuded</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>name</th>
+                <th>category</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for resource in resources %}
+            <tr>
+                <td>{{ resource.id }}</td>
+                <td>{{ resource.name }}</td>
+                <td>{{ resource.category }}</td>
+            </tr>
+        {% empty %}
+            <tr>
+                <td colspan="3">Ressursse ei ole veel lisatud.</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

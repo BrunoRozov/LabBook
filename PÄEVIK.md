@@ -35,3 +35,21 @@ Django administratsiooni, autentimise, contenttypes'i ja sessioonide migratsioon
 ## Git ja panus
 
 Projekt töötati üksinda. Rollivahetusi ega paarisliikme panuseid ei ole.
+
+
+## Miks on Django LabBook õppeprojekti jaoks sobiv valik?
+
+1. Ma ütleks, et see ei ole, kuna 90% ajast ma ei saa aru mida ma teen ja OpenAi teab mu kõiki paroole.
+2.
+
+## Ressursikataloog
+
+Loodud mudel `Resource` väljadega `name` ja `category`. Mudel on adminis registreeritud ning aadressil `/catalog/` kuvatakse andmebaasist pärit tabel, kasutades Django ORM-i ja HTML-malli.
+
+Kontrollitud andmed:
+
+1. FortiGate 60E – võrguseade
+2. Cisco ISR – võrguseade
+3. Projektor – Esitustehnika
+
+Kontrolltulemused: `/catalog/` tagastas HTTP 200, olematu `/puuduv` tagastas HTTP 404 ja `/admin/` suunas sisselogimisele.
