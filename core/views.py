@@ -11,3 +11,4 @@ def home(request):
 def resources(request):
     resources = Resource.objects.all()
     return render(request, "catalog/resources.html", {"resources": resources})
+
