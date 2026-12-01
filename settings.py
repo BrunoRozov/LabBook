@@ -70,5 +70,3 @@ ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "wsgi.application"
 STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
-
-application = None

@@ -1,0 +1,18 @@
+Brauser
+   |
+   v
+WSGI / Django
+   |
+   v
+config/urls.py
+   |
+   v
+core/views.py
+   |
+   v
+Template / HttpResponse
+   |
+   v
+Brauser
+
+Andmebaasiühendus: django.db.backends.mysql + MySQL (labbook)
